@@ -39,6 +39,6 @@ group :development do
   gem "web-console"
 end
 
-gem "launchdarkly-server-sdk", "~> 8.20"
+gem "launchdarkly-server-sdk", "~> 8.22"
 
 gem "dotenv-rails", "~> 3.2", groups: [ :development, :test ]
